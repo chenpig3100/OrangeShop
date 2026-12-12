@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Noto Sans TC', 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #FFF8F5;
+  color: #1F2937;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+*:hover {
+  scrollbar-color: #D1D5DB transparent;
+}
+
+@theme inline {
+  --color-brand: #F97316;
+  --color-brand-dark: #EA580C;
+  --color-brand-light: #FED7AA;
+  --color-brand-bg: #FFF7ED;
+  --color-accent-green: #22C55E;
+  --color-accent-green-dark: #16A34A;
+  --color-surface: #FFFFFF;
+  --color-page: #FFF8F5;
+}
